@@ -1,0 +1,17 @@
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.Form1.resources
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.csproj.GenerateResource.cache
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.AssemblyInfoInputs.cache
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.AssemblyInfo.cs
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.sourcelink.json
+C:\Users\1\source\repos\Lab_9\Lab_9\bin\Debug\net8.0-windows\Lab_9.exe
+C:\Users\1\source\repos\Lab_9\Lab_9\bin\Debug\net8.0-windows\Lab_9.deps.json
+C:\Users\1\source\repos\Lab_9\Lab_9\bin\Debug\net8.0-windows\Lab_9.runtimeconfig.json
+C:\Users\1\source\repos\Lab_9\Lab_9\bin\Debug\net8.0-windows\Lab_9.dll
+C:\Users\1\source\repos\Lab_9\Lab_9\bin\Debug\net8.0-windows\Lab_9.pdb
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.dll
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\refint\Lab_9.dll
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.pdb
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\Lab_9.genruntimeconfig.cache
+C:\Users\1\source\repos\Lab_9\Lab_9\obj\Debug\net8.0-windows\ref\Lab_9.dll
